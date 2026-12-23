@@ -1,0 +1,2 @@
+292d1a60e4956f2902dddf0a0317585e2b59743889b4bd3634a57b7b561a650f  NEXUS_Memory_Hub_v0.1.2_SourceReview.zip
+59917f5510bed43550c6733dab21c11775e31d3e2161d2ed800fcea64beba156  NEXUS_Jarvis_Testwissen_v0.1.0_SourceReview.zip
