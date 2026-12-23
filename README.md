@@ -2,6 +2,17 @@
 
 Ein unabhängiges, nichtkommerzielles Forschungs- und Hobbyprojekt für ein lokales KI-System mit gemeinsamem, nachvollziehbarem Wissensspeicher.
 
+## Quellcode zur Einsicht – 24.12.2026
+
+| Paket | Erneute automatisierte Prüfung unter Linux |
+| --- | --- |
+| [NEXUS Memory Hub v0.1.2 – Quellcode und Testpaket](NEXUS_Memory_Hub_v0.1.2_SourceReview.zip) | 55/55 bestanden |
+| [NEXUS Testwissen v0.1.0 – eigenständiger FreeJarvis-Adapter](NEXUS_Jarvis_Testwissen_v0.1.0_SourceReview.zip) | 9/9 bestanden |
+
+[Prüfergebnisse, Herkunft und Lizenzstatus](QUELLCODE-PRUEFUNG.md) · [SHA-256-Prüfsummen](SHA256SUMS.txt). Die Archive enthalten die unveränderten technischen Testversionen mit aktualisierten Anleitungen. Kein FreeJarvis-Quellcode, keine privaten Wissensdaten.
+
+**Lizenz noch nicht festgelegt.** Öffentlich zur Einsicht und fachlichen Prüfung; keine allgemeine Nutzungs- oder Weiterverteilungslizenz, soweit Rechte nicht bereits nach Gesetz oder GitHub-Nutzungsbedingungen gelten. Kein Produktivbetrieb.
+
 ## Die Idee und ihre Entstehung
 
 Bastian Mitterlehner ([@bastianmitterlehner-ship-it](https://github.com/bastianmitterlehner-ship-it)) ist Initiator und Ideengeber von NEXUS. Seine Vision: Mehrere KI-Systeme sollen gemeinsam arbeiten, Wissen über einzelne Gespräche hinaus nutzen, Quellen nachvollziehen und Ergebnisse kritisch überprüfen können – unter menschlicher Kontrolle.
@@ -66,13 +77,14 @@ Beim Auftrag NEXUS-WISSEN-001 rief der lokale Agent über den Adapter zwei synth
 - [ ] Quellen-IDs unverändert und datensatzbezogen wiedergeben lassen.
 - [ ] Integrierte Negativtests (keine Treffer, verweigerte Zugriffe, veränderte Daten).
 - [ ] Reproduzierbare lokale Installation und Dokumentation.
-- [ ] Freigegebene eigene Komponenten veröffentlichen.
+- [x] Eigene Testkomponenten zur öffentlichen Quellcode-Einsicht bereitstellen.
+- [ ] Eigene Softwarelizenz nach Prüfung festlegen.
 - [ ] Weitere Agenten und externe KI-Systeme kontrolliert anbinden.
 - [ ] Eigenständige NEXUS-Agentensteuerung und menschliche Freigaben erweitern.
 
 ## Datenschutz und Veröffentlichung
 
-Dieses öffentliche Repository beginnt bewusst ausschließlich mit Projektdokumentation. Private K19-Forschungsdaten, Gesprächsexporte, produktive Datenbanken, Tresor-Dateien, Schlüssel und lokale Konfigurationen bleiben außerhalb des Repositories. Eine eigene Quellcode-Veröffentlichung und deren Lizenz werden gesondert geprüft.
+Dieses öffentliche Repository enthält Projektdokumentation und die geprüften Quellcodepakete. Private K19-Forschungsdaten, Gesprächsexporte, produktive Datenbanken, Tresor-Dateien, Schlüssel und lokale Konfigurationen bleiben außerhalb des Repositories.
 
 ## Urheberschaft und Lizenzhinweise
 
@@ -83,4 +95,4 @@ Dieses öffentliche Repository beginnt bewusst ausschließlich mit Projektdokume
 
 Required Notice: Copyright 2026 Max Kröner (irgendwasmitIT)
 
-Dieses Repository übernimmt derzeit keinen FreeJarvis-Quellcode. Die Lizenz des Originals wird nicht geändert. Für die eigenen Beiträge wurde noch keine separate Softwarelizenz ausgewählt. Eine spätere Veröffentlichung von Code erfolgt mit gesonderter Prüfung der jeweiligen Rechte und Lizenzbedingungen.
+Dieses Repository enthält keinen FreeJarvis-Quellcode. Die Lizenz des Originals wird nicht geändert. Für die eigenen Beiträge wurde noch keine separate Softwarelizenz ausgewählt. Die Quellcodepakete werden zur Einsicht bereitgestellt; eine weitergehende Lizenzfreigabe bleibt einer gesonderten Entscheidung vorbehalten.
